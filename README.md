@@ -1,4 +1,4 @@
-# Northern Lens — frontend MVP
+# Northern Lens 
 
 A responsive blue-and-white React + Vite prototype for a location-based community documentation platform.
 
