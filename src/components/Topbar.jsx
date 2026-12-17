@@ -1,0 +1,4 @@
+import { Bell, Search, Menu } from "lucide-react";
+export default function Topbar({ onMenu }) {
+  return <header className="topbar"><button className="mobile-menu icon-button" onClick={onMenu}><Menu size={20} /></button><div className="topbar-location"><span className="location-live" /> Exploring <strong>Northern Ghana</strong></div><div className="topbar-actions"><label className="top-search"><Search size={16} /><input placeholder="Search places, stories..." /></label><button className="icon-button notification-button" aria-label="Notifications"><Bell size={19} /><i /></button><div className="top-avatar">GE</div></div></header>;
+}

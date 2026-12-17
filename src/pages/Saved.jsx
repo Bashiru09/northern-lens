@@ -1,0 +1,2 @@
+import { Bookmark } from "lucide-react";
+export default function Saved() { return <div className="page-content"><div className="page-intro"><span className="eyebrow">YOUR COLLECTION</span><h1>Keep what <em>matters.</em></h1><p>Stories you save will be easy to find here.</p></div><div className="empty-state"><Bookmark size={28} /><h2>Your saved stories live here.</h2><p>Save community reports to revisit them later.</p></div></div>; }
